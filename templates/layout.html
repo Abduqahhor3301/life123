@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {% if title %}
+      <title>{{ title }}</title>
+    {% else %}
+      <title>Flask Blog</title>
+    {% endif %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='backend.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+    
+  </head>
+
+  <body>
+    <div class="container">
+
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <div class="alert alert-{{ category }}">
+                {{ message }}
+            </div>
+        {% endfor %}
+      {% endwith %}
+      <header class="site-header">
+        <a href="{{ url_for('home') }}" class="logo">Life 1.0 · 2.0 · 3.0</a>
+
+        <nav>
+          <a href="{{ url_for('about') }}">About</a>
+          <a href="{{ url_for('article_list') }}">Articles</a>
+          <a href="{{ url_for('topic') }}">Topics</a>
+          <a href="https://t.me/Silicon_Valley_Califorrnia">Telegram</a>
+          {% if session.get('is_admin') %}
+            <a href="{{ url_for('article_backend') }}">Write</a>
+            <a href="{{ url_for('logout') }}">Log out</a>
+          {% endif %}
+        </nav>
+      </header>
+
+      <hr class="top-line">
+
+      {% block content %}
+      {% endblock %}
+
+      <footer style="display:flex; gap:10px; color:rgb(96,96,96); margin-top:100px;">
+        <a>Telegram</a>
+        <a>GitHub</a>
+        <a>Email</a>
+      </footer>
+
+    </div>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% block content %}
+<main>
+  <p class="date" style="margin-top:60px;">{{ a.date|dmy }}{% if a.topic %} · {{ a.topic }}{% endif %}</p>
+  <h1 style="margin-top:5px;">{{ a.title }}</h1>
+
+  {% if a.subheading %}
+    <p style="color:rgb(96,96,96); font-size:19px;">{{ a.subheading }}</p>
+  {% endif %}
+
+  <hr class="row-line">
+
+  {% if a.text %}
+    {% for paragraph in a.text.split("\n") if paragraph.strip() %}
+      <p style="font-size:18px; line-height:1.7;">{{ paragraph }}</p>
+    {% endfor %}
+  {% else %}
+    <p style="color:rgb(96,96,96);">This article has no text yet.</p>
+  {% endif %}
+  {% if session.get('is_admin') %}
+  <form method="post" action="{{ url_for('delete_article', id=a.id) }}"
+        onsubmit="return confirm('Delete this article?');" style="margin-top:40px;">
+    <button type="submit" class="btn-draft" style="margin-left:0;">Delete</button>
+  </form>
+{% endif %}
+  <p style="margin-top:40px;"><a href="{{ url_for('article_list') }}">← Back to articles</a></p>
+</main>
+{% endblock %}

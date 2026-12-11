@@ -1,0 +1,39 @@
+{% extends "layout.html" %}
+{% block content %}
+<main>
+  <h1 style="margin-top:80px;">Write a new article</h1>
+
+  <form method="post">
+    <p class="field-label">Title</p>
+    <input class="field" type="text" name="title" required>
+
+    <p class="field-label">Subheading <span style="color:rgb(96,96,96);">(optional)</span></p>
+    <input class="field" type="text" name="subheading">
+
+    <div class="topic-date-row">
+      <div>
+        <p class="field-label">Topic</p>
+        <select class="field-small" name="topic">
+          <option value="Life">Life</option>
+          <option value="Philosophy">Philosophy</option>
+          <option value="AI">AI</option>
+          <option value="Ideas">Ideas</option>
+        </select>
+      </div>
+      <div>
+        <p class="field-label">Date</p>
+        <input class="field-small" type="date" name="date">
+      </div>
+    </div>
+
+    <p class="field-label">Text</p>
+    <textarea class="field-text" name="text" required></textarea>
+
+    <div>
+      <button class="btn-publish" type="submit" name="action" value="publish">Publish</button>
+      <button class="btn-draft" type="submit" name="action" value="draft">Save as draft</button>
+    </div>
+  </form>
+</main>
+{% endblock %}
+

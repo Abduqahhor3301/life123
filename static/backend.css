@@ -1,0 +1,49 @@
+.field-label {
+  margin-top: 20px;
+}
+
+.field, .field-small, .field-text {
+  border: 1px solid rgb(154, 149, 149);
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.field {
+  width: 520px;
+  height: 35px;
+}
+
+.field-small {
+  width: 220px;
+  height: 35px;
+}
+
+.field-text {
+  width: 600px;
+  height: 160px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.topic-date-row {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-publish {
+  width: 90px;
+  height: 35px;
+  border: none;
+  background-color: rgb(11, 38, 128);
+  color: white;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.btn-draft {
+  width: 120px;
+  height: 35px;
+  border-radius: 8px;
+  border: 1px solid;
+  margin-left: 10px;
+}

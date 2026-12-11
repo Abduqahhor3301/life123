@@ -1,0 +1,59 @@
+.container{
+  max-width:680px;
+  margin:0 auto;
+  padding: 0 24px;
+}
+body{
+  background-color:#F7F5F0;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+.site-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #16181D;
+  text-decoration: none;
+  white-space: nowrap;
+}
+nav{
+  display:flex;
+  gap:16px;
+}
+hr{
+  border-top:1px solid #DDD8CC;
+}
+.top-line{
+  margin-top:25px;
+}
+.other{
+  display:flex;
+  font-size:15px;
+  color:rgb(6, 77, 177);
+  margin-top:50px;
+}
+.bottom-line{
+  margin-top:40px;
+}
+.footer-text{
+  color:rgb(96,96,96);
+  font-size:15px;
+  margin-top:50px;
+}
+.article-header{
+  margin-top:35px;
+}
+.time1{
+  color:rgb(96,96,96);
+  font-size:14px;
+}
+.seneka{
+  margin-top:1px;
+}

@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<main>
+  <h1 style="margin-top:50px;">Topics</h1>
+  <p style="color:rgb(96,96,96); font-size:17px; margin-top:1px;">Browse everything I write by theme.</p>
+  <hr class="hero-line">
+
+  {% for t in topics %}
+  <div class="topic-row">
+    <div class="topic-info">
+      <h2>{{ t.name }}</h2>
+      <p style="color:rgb(50, 50, 50);">{{ t.description }}</p>
+    </div>
+
+    {% if t.count > 0 %}
+      <a class="topic-count" href="{{ url_for('topic_articles', name=t.name) }}">
+        {{ t.count }} article{{ 's' if t.count != 1 }} →
+      </a>
+    {% else %}
+      <span class="topic-count">No articles yet</span>
+    {% endif %}
+  </div>
+   {% if not loop.last %}<hr>{% endif %}
+  {% endfor %}
+</main>
+{% endblock %}

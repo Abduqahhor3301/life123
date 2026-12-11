@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block content %}
+<main>
+  <h1 style="margin-top:50px;">{{ topic }}</h1>
+  <p style="margin-top:0;"><a href="{{ url_for('topic') }}" style="color:rgb(96,96,96);">← All topics</a></p>
+  <hr class="articles-line">
+
+  {% for a in articles %}
+    <p class="date">{{ a.date|dmy }}</p>
+    <a class="article-title" href="{{ url_for('article', id=a.id) }}">{{ a.title }}</a>
+    <hr class="row-line">
+  {% endfor %}
+</main>
+{% endblock %}

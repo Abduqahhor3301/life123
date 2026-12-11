@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% block content %}
+      <main>
+        <h1 style="margin-top:45px;">About</h1>
+        <img style="margin-top:20px;
+                    object-fit:cover;
+                    width:160px;
+                    height:160px;
+                    border-radius:80px;
+                    object-position:left;" src="{{ url_for('static', filename='me.jpg') }}">
+        <h2>Hi, I am Abduqahhor Alimjonov.</h2>
+        <p style="font-size:19px;
+                  color:rgb(96,96,96);">I better call myself who is trying to be builder. I want to be helper by using my niche skills.</p>
+        <h1 style="margin-top:45px;">What I'm working on</h1>
+        <p style="font-size:17px;
+                  margin-top:20px;">Nothing much. I decided to go with backend firts. Then, I am going to move to AI engineering. Overall: trying to be an engineer.
+        </p>
+        <h1 style="margin-top:20px;">Where I am going</h1>
+        <p style="font-size:17px;
+                  margin-top:20px;">I am going to experience different things consciously. That is it.
+        </p>
+        <h1 style="margin-top:20px;">Find Me</h1>
+        <p>I share things which are worth to do so on my <br><a href="https://t.me/Silicon_Valley_Califorrnia" style="color:rgb(17, 94, 183);">Telegram channel</a>. You can also reach me through <a href="mailto:abduqahhor102@gmail.com" style="color:rgb(17, 94, 183);">email</a></p>
+        <hr class="footer-line">
+      </main>
+
+{% endblock %}

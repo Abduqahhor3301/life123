@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {% if title %}
+      <title>{{ title }}</title>
+    {% else %}
+      <title>Flask Blog</title>
+    {% endif %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+  </head>
+  <body>
+    <div class="container">
+
+      <header class="site-header">
+      <a href="{{ url_for('home') }}" class="logo">Life 1.0 · 2.0 · 3.0</a>
+        <nav>
+          <a href="{{ url_for('about') }}">About</a>
+          <a href="{{ url_for('article_list') }}">Articles</a>
+          <a href="{{ url_for('topic') }}">Topics</a>
+          <a href="https://t.me/Silicon_Valley_Califorrnia">Telegram</a>
+        </nav>
+        <div style="display:flex;
+                    gap:10px;
+                    margin-left:100px;">
+          <a href="{{url_for('login')}}" style="font-weight:bold;
+                            font-size:17px;">Login</a>
+          <a href="{{url_for('register')}}" style="font-weight:bold;
+                            font-size:17px;">Register</a>
+        </div>
+      </nav>
+      </header>
+      <hr class="top-line">
+      <main>
+        <p class="label">IDEAS &#183; PHILOSOPHY &#183; AI
+        </p>
+        <h1 class="hero-title">Ideas about life, minds and machines.</h1>
+        <pre class="hero-text">I am Abduqahhor, a builder learning to build AI. This where I
+          write down what I think and what I learn.</pre>
+        <button class="button">Read the articles</button>
+        <hr class="hero-line">
+
+
+        <h1 class="articles-heading">Articles</h1>
+        <hr class="articles-line">
+        <p class="date">19.05.2026</p>
+        <a class="article-title" href="article1.html" target="_blank">Ethical letters to Lucius</a>
+        <hr class="row-line">
+        <p class="date">01.08.2026</p>
+        <p class="article-title">What am I doing?</p>
+        <hr class="row-line">
+        <p class="date">10.08.2026</p>
+        <p class="article-title">Naval Ravikant</p>
+
+        <h1 class="about-heading">About</h1>
+        <p class="about-text">
+          My fullname is Abduqahhor Alimjonov. I want to be<br>
+          helper using the thing I am good at.
+        </p>
+        <hr class="footer-line">
+      </main>
+      <footer style="display:flex;
+                     gap:10px;
+                     color:rgb(96,96,96);">
+        <a>Telegram</a>
+        <a>GitHub</a>
+        <a>Email</a>
+      </footer>
+    </div>
+  </body>
+</html>

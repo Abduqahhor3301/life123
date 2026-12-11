@@ -1,0 +1,201 @@
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 24px;
+  margin-bottom:500px;
+}
+
+body {
+  background-color: #F7F5F0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover{
+  color:blue;
+  text-decoration:underline;
+}
+
+/* ---------- Header ---------- */
+
+.topic-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.topic-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.topic-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: rgb(96, 96, 96);
+  font-size: 15px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding-top: 10px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.top-line{
+  border-top:1px solid #DDD8CC;
+  margin-top:25px;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #16181D;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav {
+  gap: 16px;
+  display: flex;
+}
+
+/* ---------- Lines (every <hr> shares this) ---------- */
+
+hr {
+  border-top:1px solid #DDD8CC;
+}
+.hero-title {
+  margin-top: 20px;
+  font-size: 46px;
+  max-width: 100%;
+}
+.hero-line {
+  margin-top: 50px;
+}
+
+.articles-line {
+  margin-top: 40px;
+}
+
+.row-line {
+  margin-top: 20px;
+}
+
+.footer-line {
+  margin-top: 40px;
+}
+
+/* ---------- Hero ---------- */
+
+.label {
+  color: rgb(12, 88, 163);
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 60px;
+}
+
+.hero-input {
+  border: none;
+  width: 500px;
+  height: 90px;
+}
+
+.hero-text {
+  color: rgb(96, 96, 96);
+  font-size: 15px;
+  margin-top: 50px;
+  white-space: pre-wrap;
+}
+
+.button {
+  display: inline-block;
+  color: white;
+  background-color: rgb(43, 81, 207);
+  height: 40px;
+  line-height: 40px;
+  border-radius: 10px;
+  padding: 0 10px;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 13.3px;
+}
+
+.button:hover {
+  color: white;
+  text-decoration: none;
+  background-color: rgb(35, 66, 170);
+}
+
+/* ---------- Articles ---------- */
+
+.articles-heading {
+  margin-top: 60px;
+}
+
+.date {
+  font-size: 13px;
+  color: rgb(96, 96, 96);
+  margin-bottom: 0;
+}
+
+.article-title {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+/* ---------- About ---------- */
+
+.about-heading {
+  margin-top: 100px;
+}
+
+.about-text {
+  color: rgb(96, 96, 96);
+  font-size: 14px;
+}
+
+/* ---------- Footer ---------- */
+
+.footer-text {
+  margin-top: 30px;
+  color: rgb(96, 96, 96);
+}
+
+.alert {
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+.alert-danger {
+  background-color: #fbe4e4;
+  color: #8a1f1f;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 20px;
+  }
+  .hero-title {
+    font-size: 34px;
+  }
+  .field, .field-small, .field-text {
+    width: 100%;
+  }
+}
